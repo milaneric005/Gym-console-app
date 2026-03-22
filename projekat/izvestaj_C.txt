@@ -1,0 +1,10 @@
+===== IZVEŠTAJ: LISTA REZERVACIJA ZA DATUM REZERVACIJE 31.01.2025.I ODABRANOG INSTRUKTORAinstruktor1 =====
+
+Instruktor     |Ime            |Sifra   |Mesto   |Datum       
+--------------------------------------------------
+instruktor1    |korisnik4      |3456GH  |C, 2    |31.01.2025. 
+--------------------------------------------------
+instruktor1    |korisnik1      |3456GH  |C, 3    |31.01.2025. 
+--------------------------------------------------
+instruktor1    |korisnik2      |3456GH  |A, 3    |31.01.2025. 
+--------------------------------------------------

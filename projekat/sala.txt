@@ -1,0 +1,2 @@
+sala123|sala1|3|A, B, C
+sala456|sala2|5|A, B, C, D, E

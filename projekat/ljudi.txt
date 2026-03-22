@@ -1,0 +1,13 @@
+admin|admin123|Branko|Mitrovic|administrator|aktivan|premium|24.09.2017.
+instruktor1|instruktor111|Stefan|Vidovic|instruktor|aktivan|premium|11.04.2019.
+instruktor2|instruktor222|Pavle|Filipovic|instruktor|aktivan|standard|19.08.2018.
+instruktor3|instruktor333|Dragana|Bajic|instruktor|aktivan|premium|02.02.2020.
+korisnik1|korisnik111|Goran|Grbovic|registrovani clan|aktivan|standard|27.06.2025.
+korisnik2|korisnik222|Filip|Aleksic|registrovani clan|aktivan|standard|11.02.2025.
+korisnik3|korisnik333|Nikolina|Novakovic|registrovani clan|aktivan|premium|26.06.2025.
+korisnik4|korisnik444|Emilija|Markovic|registrovani clan|aktivan|premium|23.06.2025.
+filip123|fico123|Filip|Jancic|registrovani clan|neaktivan|standard|12.12.2024.
+blagoje|blagoje3|Blagoje|Slogirani|registrovani clan|neaktivan|standard|12.12.2024.
+instruktor4|instruktor444|Boban|Rajovic|instruktor|aktivan|standard|12.02.2025.
+milan|milan123|Milan|Eric|registrovani clan|aktivan|standard|21.06.2025.
+instruktor5|instruktor555|Dragan|Lukic|instruktor|aktivan|standard|24.06.2025.

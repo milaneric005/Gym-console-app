@@ -1,0 +1,4 @@
+trening1|Grudi/triceps|55|instruktor2|Kanap za triceps i benc za grudi.|standard
+trening2|Ledja/biceps|50|instruktor1|Veslanje za ledja i zgibovi za biceps.|standard
+trening3|Stomak/noge|65|instruktor3|Plenk i leg-press|premium
+trening4|Kardio|45|instruktor4|Vezbe za kardio.|standard

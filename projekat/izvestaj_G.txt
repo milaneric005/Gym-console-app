@@ -1,0 +1,3 @@
+===== IZVEŠTAJ: TRI NAJPOPULARNIJA TRENINGA ZA PRETHODNIH GODINU DANA =====
+trening2: 5 rezervacija
+trening3: 1 rezervacija

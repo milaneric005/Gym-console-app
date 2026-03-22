@@ -1,0 +1,6 @@
+1234|sala123|10:30|11:25|utorak, cetvrtak, subota|trening1
+5678|sala456|17:00|17:50|ponedeljak, sreda, petak|trening2
+9012|sala123|11:55|13:00|ponedeljak, utorak, cetvrtak, petak|trening3
+3456|sala456|10:40|11:30|utorak, cetvrtak, nedelja|trening2
+7890|sala123|13:15|14:20|ponedeljak, sreda, subota, nedelja|trening3
+9999|sala123|14:25|15:10|ponedeljak, utorak, petak|trening4

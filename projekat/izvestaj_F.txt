@@ -1,0 +1,2 @@
+===== IZVEŠTAJ: UKUPAN BROJ REZERVACIJA PO UPLAĆENIM PAKETIMA =====
+standard: 1 rezervacija
